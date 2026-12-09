@@ -5,7 +5,7 @@ compressed. Most quantization papers report accuracy, latency and model size. Th
 different question: after you quantize an Indonesian sentiment classifier, does it still give the
 same *reasons* for its predictions?
 
-Accepted at **ICCSCI 2025**.
+Published at **ICCSCI 2026** in *Procedia Computer Science* 289, pp. 1084–1093 ([doi:10.1016/j.procs.2026.08.328](https://doi.org/10.1016/j.procs.2026.08.328)).
 
 **Authors:** Helena Aurelia Sanjaya, Marvel Collin, Bertrand Geraldo Tjahyadi, Prof. Derwin Suhartono.
 
@@ -478,11 +478,15 @@ per sample to keep wall-clock time manageable.
 ## Citation
 
 ```bibtex
-@inproceedings{sanjaya2025quantization,
+@inproceedings{sanjaya2026quantization,
   title     = {Quantization Effects on Explainability in Indonesian Transformer-Based Sentiment Analysis},
   author    = {Sanjaya, Helena Aurelia and Collin, Marvel and Tjahyadi, Bertrand Geraldo and Suhartono, Derwin},
   booktitle = {International Conference on Computer Science and Computational Intelligence (ICCSCI)},
-  year      = {2025}
+  series    = {Procedia Computer Science},
+  volume    = {289},
+  pages     = {1084--1093},
+  year      = {2026},
+  doi       = {10.1016/j.procs.2026.08.328}
 }
 ```
 
